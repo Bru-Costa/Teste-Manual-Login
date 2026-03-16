@@ -7,7 +7,7 @@ Este material apresenta de forma clara e acessível o processo completo de teste
 ## 📋 Para quem é este material
 
 Ideal para quem está começando na área de Qualidade de Software (QA) ou quer solidificar conhecimentos básicos.  
-**Pré-requisitos:** Conhecimentos prévio sobre aplicações sobre WEB e noções básicas sobre testes de software.
+**Pré-requisitos:** Conhecimentos prévio sobre aplicações WEB e noções básicas sobre testes de software.
 
 ---
 
